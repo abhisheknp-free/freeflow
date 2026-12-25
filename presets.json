@@ -1,0 +1,409 @@
+{
+  "adjustmentLayersStarter": [
+    {
+      "desc": "Example saved look. Replace with your own: make it once, Save to My Library.",
+      "effects": [
+        "Lumetri Color",
+        "Film Grain"
+      ],
+      "id": "my-reel-look-1",
+      "name": "My Reel Look 1",
+      "gradient": "linear-gradient(135deg,#6c8cff,#00c2ff)"
+    },
+    {
+      "desc": "Light sharpen + warm Lumetri on an adjustment layer.",
+      "effects": [
+        "Lumetri Color",
+        "Sharpen"
+      ],
+      "id": "talking-head-clean",
+      "name": "Talking Head \u2014 Clean",
+      "gradient": "linear-gradient(135deg,#6c8cff,#00c2ff)"
+    },
+    {
+      "desc": "Teal / warm cinematic grade on an adjustment layer.",
+      "effects": [
+        "Lumetri Color"
+      ],
+      "id": "travel-cinematic",
+      "name": "Travel \u2014 Cinematic",
+      "gradient": "linear-gradient(135deg,#6c8cff,#00c2ff)"
+    }
+  ],
+  "effects": [
+    {
+      "desc": "Teal shadows, warm highlights. Lumetri-based look.",
+      "id": "cinematic-teal",
+      "name": "Cinematic Teal",
+      "type": "lumetri",
+      "values": {
+        "contrast": 12,
+        "saturation": 108,
+        "temperature": -8,
+        "tint": 6
+      },
+      "category": "Cinematic",
+      "gradient": "linear-gradient(135deg,#0f766e,#f59e0b)",
+      "matchName": "AE.ADBE Lumetri"
+    },
+    {
+      "desc": "Soft warm skin tones for talking-head.",
+      "id": "clean-warm",
+      "name": "Clean Warm",
+      "type": "lumetri",
+      "values": {
+        "contrast": 8,
+        "saturation": 105,
+        "temperature": 10
+      },
+      "category": "Clean",
+      "gradient": "linear-gradient(135deg,#f59e0b,#fde68a)",
+      "matchName": "AE.ADBE Lumetri"
+    },
+    {
+      "desc": "Crushed blacks, low saturation.",
+      "id": "moody-dark",
+      "name": "Moody Dark",
+      "type": "lumetri",
+      "values": {
+        "contrast": 22,
+        "exposure": -0.3,
+        "saturation": 82,
+        "temperature": -4
+      },
+      "category": "Cinematic",
+      "gradient": "linear-gradient(135deg,#111,#444)",
+      "matchName": "AE.ADBE Lumetri"
+    },
+    {
+      "desc": "High-contrast black & white + grain.",
+      "id": "bw-film",
+      "name": "B&W Film",
+      "type": "lumetri",
+      "values": {
+        "contrast": 18,
+        "saturation": 0
+      },
+      "category": "Film",
+      "gradient": "linear-gradient(135deg,#000,#fff)",
+      "matchName": "AE.ADBE Lumetri"
+    },
+    {
+      "desc": "Lifted blacks, faded film look.",
+      "id": "vintage-fade",
+      "name": "Vintage Fade",
+      "type": "lumetri",
+      "values": {
+        "contrast": -12,
+        "saturation": 88
+      },
+      "category": "Film",
+      "gradient": "linear-gradient(135deg,#d6a679,#8a6d4b)",
+      "matchName": "AE.ADBE Lumetri"
+    },
+    {
+      "desc": "Bright, punchy reels look.",
+      "id": "pop-colour",
+      "name": "Pop Colour",
+      "type": "lumetri",
+      "values": {
+        "contrast": 14,
+        "saturation": 125,
+        "vibrance": 15
+      },
+      "category": "Reel",
+      "gradient": "linear-gradient(135deg,#ff2d55,#ffd166)",
+      "matchName": "AE.ADBE Lumetri"
+    },
+    {
+      "desc": "Scale 100 \u2192 120 over the clip. Motion effect.",
+      "id": "zoom-in-120",
+      "name": "Zoom In 120%",
+      "type": "transform",
+      "values": {
+        "scaleEnd": 120,
+        "scaleStart": 100
+      },
+      "category": "Motion",
+      "gradient": "linear-gradient(135deg,#6c8cff,#111)",
+      "matchName": "AE.ADBE Transform"
+    },
+    {
+      "desc": "Scale 115 \u2192 100, calm reveal.",
+      "id": "slow-zoom-out",
+      "name": "Slow Zoom Out",
+      "type": "transform",
+      "values": {
+        "scaleEnd": 100,
+        "scaleStart": 115
+      },
+      "category": "Motion",
+      "gradient": "linear-gradient(135deg,#00c2ff,#6c8cff)",
+      "matchName": "AE.ADBE Transform"
+    },
+    {
+      "desc": "Soft light glow for titles / B-roll.",
+      "id": "glow-soft",
+      "name": "Glow \u2014 Soft",
+      "type": "glow",
+      "values": {
+        "amount": 35
+      },
+      "category": "Clean",
+      "gradient": "linear-gradient(135deg,#fff,#ffd166)",
+      "matchName": "AE.ADBE Glow"
+    },
+    {
+      "desc": "Light sharpening, no halos.",
+      "id": "sharpen-clean",
+      "name": "Sharpen \u2014 Clean",
+      "type": "sharpen",
+      "values": {
+        "amount": 28
+      },
+      "category": "Clean",
+      "gradient": "linear-gradient(135deg,#e5e7eb,#9ca3af)",
+      "matchName": "AE.ADBE Sharpen"
+    }
+  ],
+  "note": "Text presets point to .mogrt files in /mogrts. Put your exported Essential Graphics templates there with the same file name. Effect / transition presets use Premiere's built-in names, so they work without extra files. Adjustment-layer looks are saved by the user in My Library \u2014 see README.",
+  "shortcuts": [
+    {
+      "action": "addAdjustmentLayer",
+      "id": "add-adjustment",
+      "keys": "Alt + A",
+      "name": "Add Adjustment Layer"
+    },
+    {
+      "action": "addText",
+      "id": "add-text",
+      "keys": "Alt + T",
+      "name": "Add Text at Playhead"
+    },
+    {
+      "action": "addTransition",
+      "id": "add-transition",
+      "keys": "Alt + D",
+      "name": "Add Cross Dissolve"
+    },
+    {
+      "action": "saveLook",
+      "id": "save-look",
+      "keys": "Alt + S",
+      "name": "Save Selected as Look"
+    },
+    {
+      "action": "duplicateClip",
+      "id": "duplicate",
+      "keys": "Alt + Drag",
+      "name": "Duplicate Selected Clip"
+    },
+    {
+      "action": "rippleDelete",
+      "id": "ripple-delete",
+      "keys": "Shift + Delete",
+      "name": "Ripple Delete Gap"
+    },
+    {
+      "action": "exportFrame",
+      "id": "export-frame",
+      "keys": "Ctrl + Shift + E",
+      "name": "Export Frame (Poster)"
+    },
+    {
+      "action": "toggleSafeMargins",
+      "id": "toggle-safe",
+      "keys": "Alt + M",
+      "name": "Toggle Safe Margins"
+    }
+  ],
+  "text": [
+    {
+      "desc": "Big centre title, pop-in. Edit text, font & colour after applying.",
+      "font": "Inter Bold",
+      "id": "reel-title-bold",
+      "mogrt": "Reel-Title-Bold.mogrt",
+      "name": "Reel Title \u2014 Bold",
+      "size": 96,
+      "category": "Hook",
+      "style": {
+        "color": "#ffffff",
+        "bg": "linear-gradient(135deg,#6c8cff,#b84dff)",
+        "weight": "900"
+      }
+    },
+    {
+      "desc": "Clean outline title for hooks.",
+      "font": "Inter Bold",
+      "id": "reel-title-outline",
+      "mogrt": "Reel-Title-Outline.mogrt",
+      "name": "Reel Title \u2014 Outline",
+      "size": 88,
+      "category": "Hook",
+      "style": {
+        "color": "#ffffff",
+        "bg": "linear-gradient(135deg,#111,#333)",
+        "weight": "800"
+      }
+    },
+    {
+      "desc": "Name + role, slides in from left.",
+      "font": "Inter Medium",
+      "id": "lower-third",
+      "mogrt": "Lower-Third.mogrt",
+      "name": "Lower Third",
+      "size": 48,
+      "category": "Lower Third",
+      "style": {
+        "color": "#111111",
+        "bg": "linear-gradient(135deg,#ffd166,#ffffff)",
+        "weight": "600"
+      }
+    },
+    {
+      "desc": "One word at a time, for captions / hooks.",
+      "font": "Inter ExtraBold",
+      "id": "popup-word",
+      "mogrt": "Popup-Word.mogrt",
+      "name": "Pop-up Word",
+      "size": 84,
+      "category": "Caption",
+      "style": {
+        "color": "#ffe600",
+        "bg": "linear-gradient(135deg,#111,#ff2d55)",
+        "weight": "900"
+      }
+    },
+    {
+      "desc": "Fast scale + position, first 2 seconds.",
+      "font": "Inter Black",
+      "id": "kinetic-hook",
+      "mogrt": "Kinetic-Hook.mogrt",
+      "name": "Kinetic Hook",
+      "size": 92,
+      "category": "Hook",
+      "style": {
+        "color": "#ffffff",
+        "bg": "linear-gradient(135deg,#ff6b00,#ff2d55)",
+        "weight": "900"
+      }
+    },
+    {
+      "desc": "Small, readable, safe for reels.",
+      "font": "Inter Regular",
+      "id": "subtitle-clean",
+      "mogrt": "Subtitle-Clean.mogrt",
+      "name": "Subtitle \u2014 Clean",
+      "size": 44,
+      "category": "Caption",
+      "style": {
+        "color": "#ffffff",
+        "bg": "linear-gradient(135deg,#222,#555)",
+        "weight": "400"
+      }
+    },
+    {
+      "desc": "Badge style for promos and client work.",
+      "font": "Inter Bold",
+      "id": "price-offer",
+      "mogrt": "Price-Offer.mogrt",
+      "name": "Price / Offer Tag",
+      "size": 56,
+      "category": "Promo",
+      "style": {
+        "color": "#111111",
+        "bg": "linear-gradient(135deg,#7CFC00,#00c2ff)",
+        "weight": "800"
+      }
+    },
+    {
+      "desc": "Follow / subscribe end screen.",
+      "font": "Inter Bold",
+      "id": "end-card",
+      "mogrt": "End-Card-Follow.mogrt",
+      "name": "End Card \u2014 Follow",
+      "size": 64,
+      "category": "Hook",
+      "style": {
+        "color": "#fff",
+        "bg": "#333",
+        "weight": "700"
+      }
+    }
+  ],
+  "transitions": [
+    {
+      "desc": "Smooth fade between clips.",
+      "duration": 0.5,
+      "id": "cross-dissolve",
+      "name": "Cross Dissolve",
+      "premiereName": "Cross Dissolve",
+      "category": "Fade",
+      "icon": "\u2192"
+    },
+    {
+      "desc": "Fade through black.",
+      "duration": 0.5,
+      "id": "dip-black",
+      "name": "Dip to Black",
+      "premiereName": "Dip to Black",
+      "category": "Fade",
+      "icon": "\u2192"
+    },
+    {
+      "desc": "Fade through white, bright cut.",
+      "duration": 0.4,
+      "id": "dip-white",
+      "name": "Dip to White",
+      "premiereName": "Dip to White",
+      "category": "Fade",
+      "icon": "\u2192"
+    },
+    {
+      "desc": "Softer, film-style dissolve.",
+      "duration": 0.6,
+      "id": "film-dissolve",
+      "name": "Film Dissolve",
+      "premiereName": "Film Dissolve",
+      "category": "Fade",
+      "icon": "\u2192"
+    },
+    {
+      "desc": "Punch-in cut, for reels.",
+      "duration": 0.35,
+      "id": "zoom",
+      "name": "Zoom",
+      "premiereName": "Zoom",
+      "category": "Motion",
+      "icon": "\u2192"
+    },
+    {
+      "desc": "Slide to next clip.",
+      "duration": 0.4,
+      "id": "slide",
+      "name": "Slide",
+      "premiereName": "Slide",
+      "category": "Motion",
+      "icon": "\u2192"
+    },
+    {
+      "desc": "Clean wipe.",
+      "duration": 0.4,
+      "id": "wipe",
+      "name": "Wipe",
+      "premiereName": "Wipe",
+      "category": "Motion",
+      "icon": "\u2192"
+    },
+    {
+      "desc": "Round iris open / close.",
+      "duration": 0.5,
+      "id": "iris-round",
+      "name": "Iris Round",
+      "premiereName": "Iris Round",
+      "category": "Motion",
+      "icon": "\u2192"
+    }
+  ],
+  "version": "1.2.0"
+}

@@ -1,0 +1,70 @@
+{
+  "author": "Free",
+  "description": "One-click editable text effects, effects, transitions, saved adjustment layers and shortcuts for Premiere Pro.",
+  "entrypoints": [
+    {
+      "id": "mainPanel",
+      "label": {
+        "default": "FreeFlow"
+      },
+      "maximumSize": {
+        "height": 1200,
+        "width": 420
+      },
+      "minimumSize": {
+        "height": 520,
+        "width": 320
+      },
+      "preferredDockedSize": {
+        "height": 700,
+        "width": 360
+      },
+      "preferredFloatingSize": {
+        "height": 700,
+        "width": 360
+      },
+      "type": "panel"
+    }
+  ],
+  "host": {
+    "app": "premierepro",
+    "minVersion": "25.6.0"
+  },
+  "icons": [
+    {
+      "height": 48,
+      "path": "icons/icon-48.png",
+      "scale": [
+        1,
+        2
+      ],
+      "species": [
+        "generic"
+      ],
+      "theme": [
+        "darkest",
+        "dark",
+        "medium",
+        "lightest",
+        "light"
+      ],
+      "width": 48
+    }
+  ],
+  "id": "com.free.freeflow",
+  "main": "index.html",
+  "manifestVersion": 5,
+  "name": "FreeFlow",
+  "requiredPermissions": {
+    "ipc": {
+      "enablePluginCommunication": true
+    },
+    "launchProcess": {
+      "schemes": [
+        "https"
+      ]
+    },
+    "localFileSystem": "request"
+  },
+  "version": "1.2.0"
+}

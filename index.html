@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>FreeFlow</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header class="top">
+  <div>
+    <h1>FreeFlow</h1>
+    <p class="sub">1-click edits for Premiere Pro · by Free</p>
+  </div>
+  <div class="status" id="status">Not connected</div>
+</header>
+
+<div class="project-line" id="projectLine">Open a project in Premiere Pro, then tap a preset below.</div>
+
+<!-- Quick bar — like Mako / Excalibur: the 4 jobs you do every edit, always on top -->
+<div class="quick-bar" id="quickBar">
+  <button id="quickAdjBtn" class="quick-btn">＋ Adjustment Layer</button>
+  <button id="quickTextBtn" class="quick-btn">＋ Text</button>
+  <button id="quickTransBtn" class="quick-btn">⇄ Cross Dissolve</button>
+  <button id="quickSaveBtn" class="quick-btn">★ Save Look</button>
+</div>
+
+<div class="search-row">
+  <input id="search" type="search" placeholder="Search presets…  (type, then Enter = apply first match)" />
+  <button id="favFilterBtn" class="btn ghost" title="Show favourites only">☆ Favs</button>
+  <button id="refreshBtn" class="btn ghost">↻ Project</button>
+</div>
+
+<div class="chips" id="chips"></div>
+<div class="recent" id="recentRow"></div>
+
+<nav class="tabs" id="tabs">
+  <button data-tab="text" class="active">Text</button>
+  <button data-tab="effects">Effects</button>
+  <button data-tab="transitions">Transitions</button>
+  <button data-tab="library">My Library</button>
+  <button data-tab="shortcuts">Shortcuts</button>
+</nav>
+
+<main>
+  <section id="tab-text" class="tab active">
+    <label class="field-label" for="myText">Your text — editable after you apply it</label>
+    <input id="myText" type="text" value="Your hook here" />
+    <div class="text-preview" id="textPreview">Your hook here</div>
+    <div class="text-controls">
+      <label>Colour <input id="textColor" type="color" value="#ffffff" /></label>
+      <label>Size <input id="textSize" type="range" min="32" max="120" value="72" /> <span id="textSizeVal">72</span></label>
+    </div>
+    <p class="hint">Tap a style below — it previews here first. Then edit font / size / colour in Essential Graphics after applying.</p>
+    <div class="grid" id="textGrid"></div>
+  </section>
+
+  <section id="tab-effects" class="tab">
+    <p class="hint">Select clip(s) on the timeline first, then tap an effect. Hover a tile to see the look. ★ = favourite it.</p>
+    <div class="grid" id="effectsGrid"></div>
+  </section>
+
+  <section id="tab-transitions" class="tab">
+    <p class="hint">Select the cut / clip first. Duration is in seconds — change it below.</p>
+    <label class="field-label" for="transDuration">Transition duration (seconds)</label>
+    <input id="transDuration" type="number" min="0.1" max="2" step="0.1" value="0.5" />
+    <div class="grid" id="transitionsGrid"></div>
+  </section>
+
+  <section id="tab-library" class="tab">
+    <p class="hint">Your saved adjustment layers. Make a look once, save it, reuse it in every new project.</p>
+    <div class="save-box">
+      <input id="lookName" type="text" placeholder="Name your look, e.g. My Reel Look 1" />
+      <button id="saveLookBtn" class="btn primary">+ Save selected adjustment layer</button>
+    </div>
+    <div class="grid" id="libraryGrid"></div>
+    <button id="addAdjustmentBtn" class="btn primary wide">+ Add blank adjustment layer at playhead</button>
+    <p class="hint small">How saving works: Premiere has no script call that creates a blank adjustment layer from nothing. FreeFlow keeps one template adjustment-layer file in your project / plugin folder and re-uses it. See README.md — “Adjustment layers, honestly”.</p>
+  </section>
+
+  <section id="tab-shortcuts" class="tab">
+    <p class="hint">Tap a button = run the shortcut. Set the same keys in Premiere: Edit &gt; Keyboard Shortcuts.</p>
+    <div class="grid" id="shortcutsGrid"></div>
+  </section>
+</main>
+
+<footer>
+  <div id="log" class="log">Ready.</div>
+  <div class="foot-links">
+    <button id="helpBtn" class="link">How to install</button>
+    <span>·</span>
+    <button id="resetBtn" class="link">Reset My Library</button>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
