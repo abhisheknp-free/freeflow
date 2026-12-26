@@ -1,5 +1,11 @@
 # FreeFlow — 1-click plugin for Premiere Pro
 
+![FreeFlow banner](docs/banner.png)
+
+![FreeFlow demo](docs/demo.gif)
+
+![FreeFlow panel preview](docs/panel-preview.png)
+
 By Abhishek NP (Free). One panel for text, effects, transitions, saved adjustment layers, and shortcuts.
 
 ## What it does
@@ -99,3 +105,4 @@ Issues and pull requests are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
 ## License
 
 MIT — see [LICENSE](LICENSE). Free for editors to use, study and improve.
+FreeFlow 
